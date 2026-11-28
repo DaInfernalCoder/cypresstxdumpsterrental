@@ -4,7 +4,7 @@ Outcome: dumpster-rental brochure site + GBP asset pack for Cypress, TX.
 Brand: Cypress Dumpster Rental Co · 17834 Spring Cypress Rd, Cypress, TX 77429
 Phone: +1 346-614-5215 (GHL, $1.15/mo; routes to shared IVR — Dumpster Rental workflow, call connect off, whisper on)
 Domain: cypresstxdumpsterrental.shop — registered Nov 14 2026, 1 yr (exp 2027-11-14), high privacy, autoRenew false; Vercel nameservers saved at Spaceship, public DNS live (NS=ns1/ns2.vercel-dns.com; apex+www serve HTTPS 200, verified 2026-11-14)
-Booking: https://cal.com/sumitdatta/auto-detail-service (plain link beside every call CTA)
+Booking: https://cypresstxdumpsterrental.shop/booking (plain link beside every call CTA)
 
 Truth constraints: no prices, sizes, service-area claims, reviews, or photos presented as the business's own. Stock photos (Pexels) are illustrative.
 
